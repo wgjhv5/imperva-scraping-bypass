@@ -1,0 +1,1 @@
+# imperva-scraping-bypass
